@@ -1,0 +1,132 @@
+import SwiftUI
+
+struct BrowseView: View {
+    
+    /// A random six of the artists with 20+ sprites. A `var` so `ScreenshotMode` can pin them —
+    /// shuffled picks would otherwise make every screenshot run a different Browse screen.
+    static var featuredArtists: [Artist] = {
+        let allArtists = SpriteSet.allSprites.map({ $0.artist }).filter { $0.name != "Anonymous" }
+        // Count number of occurrances of each artist
+        let counts = allArtists.reduce(into: [:]) { counts, artist in counts[artist, default: 0] += 1 }
+        // Only return artists with 20+ sprites
+        let validArtists = counts.filter { 20 <= $0.value }.map { $0.key }
+        // Pick 6 randomly
+        return Array(validArtists.shuffled().prefix(6))
+    }()
+    
+    @State private var exporting: [SpriteSet] = []
+    
+    var suggestions: [SpriteSet] {
+        guard let ids = UserDefaults.standard.stringArray(forKey: UserDefaults.Key.suggestions) else { return [] }
+        return SpriteSet.allSprites.filter({ ids.contains($0.id) })
+    }
+    
+    var body: some View {
+        ScrollView {
+            LazyVStack {
+                Group {
+                    HStack {
+                        Text("Gaming")
+                            .font(.headline)
+                        Spacer()
+                    }
+                    .safeAreaPadding(.horizontal, 20)
+                    .padding(.top)
+                    
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack {
+                            ForEach(SpriteCollection.gaming) { collection in
+                                NavigationLink(value: collection) {
+                                    BrowseCollectionPreview(collection: collection, isLarge: false)
+                                }
+                                .cellButtonStyle()
+                            }
+                            Spacer()
+                        }
+                        .scrollTargetLayout()
+                    }
+                    .scrollTargetBehavior(.viewAligned)
+                    .safeAreaPadding(.horizontal, 20)
+                    
+                    HStack {
+                        Text("Featured")
+                            .font(.headline)
+                        Spacer()
+                    }
+                    .safeAreaPadding(.horizontal, 20)
+                    .padding(.top)
+                    
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack {
+                            ForEach(SpriteCollection.featured) { collection in
+                                NavigationLink(value: collection) {
+                                    BrowseCollectionPreview(collection: collection, isLarge: true)
+                                }
+                                .cellButtonStyle()
+                            }
+                            Spacer()
+                        }
+                        .scrollTargetLayout()
+                    }
+                    .scrollTargetBehavior(.viewAligned)
+                    .safeAreaPadding(.horizontal, 20)
+                    
+                    HStack {
+                        Text("Artists")
+                            .font(.headline)
+                        Spacer()
+                    }
+                    .safeAreaPadding(.horizontal, 20)
+                    .padding(.top)
+                    
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack {
+                            ForEach(Self.featuredArtists) { artist in
+                                NavigationLink(value: artist) {
+                                    BrowseCollectionPreview(collection: SpriteCollection(artist: artist), isLarge: false)
+                                }
+                                .cellButtonStyle()
+                            }
+                            Spacer()
+                        }
+                        .scrollTargetLayout()
+                    }
+                    .scrollTargetBehavior(.viewAligned)
+                    .safeAreaPadding(.horizontal, 20)
+                }
+                
+                if 3 < suggestions.count {
+                    HStack {
+                        Text("Based on Your Recent Activity")
+                            .font(.headline)
+                        Spacer()
+                    }
+                    .safeAreaPadding(.horizontal, 20)
+                    .padding(.top)
+                    
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack {
+                            ForEach(suggestions) { sprite in
+                                SpriteGridCell(sprite: sprite) { exporting = $0 }
+                            }
+                            Spacer()
+                        }
+                        .scrollTargetLayout()
+                    }
+                    .scrollTargetBehavior(.viewAligned)
+                    .safeAreaPadding(.horizontal, 20)
+                }
+                
+                Spacer()
+                    .frame(height: 20)
+            }
+        }
+        .background(Color.groupedBackground, ignoresSafeAreaEdges: .all)
+        .navigationTitle("Browse")
+        .spriteExporter($exporting)
+    }
+}
+
+#Preview {
+    BrowseView()
+}

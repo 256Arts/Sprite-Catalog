@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- macOS ignores UIAppFonts; this is how the bundled pixel fonts register there. -->
+	<key>ATSApplicationFontsPath</key>
+	<string>.</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.graphics-design</string>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>spritepencil</string>
+	</array>
+	<key>NSUserActivityTypes</key>
+	<array>
+		<string>com.jaydenirwin.spritecatalog.viewsprite</string>
+	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>8-bit Arcade In.ttf</string>
+		<string>8-bit Arcade Out.ttf</string>
+		<string>Alkhemikal.ttf</string>
+		<string>AprilSans.otf</string>
+		<string>BasicHandwriting.ttf</string>
+		<string>BetterPixels.ttf</string>
+		<string>BitCasual.ttf</string>
+		<string>blocks.ttf</string>
+		<string>Born2bSporty.ttf</string>
+		<string>Code.ttf</string>
+		<string>Comicoro.ttf</string>
+		<string>CursivePixel.ttf</string>
+		<string>CyborgSister.ttf</string>
+		<string>DigitalDisco Thin.ttf</string>
+		<string>DigitalDisco.ttf</string>
+		<string>Disrespectful.ttf</string>
+		<string>Dogica Bold.ttf</string>
+		<string>Dogica.ttf</string>
+		<string>ElfBoyClassic.ttf</string>
+		<string>EnterCommand Bold.ttf</string>
+		<string>EnterCommand Italic.ttf</string>
+		<string>EnterCommand.ttf</string>
+		<string>European Teletext Nuevo.ttf</string>
+		<string>European Teletext.ttf</string>
+		<string>Extrude.ttf</string>
+		<string>Forma.ttf</string>
+		<string>Generic Mobile System Nuevo O.ttf</string>
+		<string>Generic Mobile System Nuevo.ttf</string>
+		<string>Generic Mobile System O.ttf</string>
+		<string>Generic Mobile System.ttf</string>
+		<string>Generic.ttf</string>
+		<string>Gothic Pixel.ttf</string>
+		<string>Half Eighties.ttf</string>
+		<string>HelvetiPixel.ttf</string>
+		<string>ImpactBits.ttf</string>
+		<string>ISL_ONYX.ttf</string>
+		<string>justabit.ttf</string>
+		<string>Kapel.ttf</string>
+		<string>KarenBook.ttf</string>
+		<string>KiwiSoda.ttf</string>
+		<string>ldcBlackRound.ttf</string>
+		<string>littleLightPixel.ttf</string>
+		<string>LycheeSoda.ttf</string>
+		<string>MeleeSans.ttf</string>
+		<string>Minimal4.ttf</string>
+		<string>Minitel.ttf</string>
+		<string>Notepen.ttf</string>
+		<string>OldWizard.ttf</string>
+		<string>Oskool.ttf</string>
+		<string>OwlsNInk.ttf</string>
+		<string>OwreKynge.ttf</string>
+		<string>PearSoda.ttf</string>
+		<string>Piacevoli.ttf</string>
+		<string>Pixeled.ttf</string>
+		<string>Pixellari.ttf</string>
+		<string>PixelMechaBold.ttf</string>
+		<string>Pixerif.ttf</string>
+		<string>PixieKid.ttf</string>
+		<string>PlanetaryContact.ttf</string>
+		<string>Press Start 2P.ttf</string>
+		<string>PxArt.ttf</string>
+		<string>RobotY.ttf</string>
+		<string>Silverfinster.ttf</string>
+		<string>SirClive.ttf</string>
+		<string>SquareSounds.ttf</string>
+		<string>Squarewave Bold.ttf</string>
+		<string>Squarewave Italic.ttf</string>
+		<string>Squarewave.ttf</string>
+		<string>SylladexFanon.ttf</string>
+		<string>TheWall.ttf</string>
+		<string>TimesNewPixel.ttf</string>
+		<string>TomAndJerry.ttf</string>
+		<string>VCR OSD Mono.ttf</string>
+		<string>W95FA.otf</string>
+	</array>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<true/>
+	</dict>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIImageName</key>
+		<string>Word Logo</string>
+		<key>UIImageRespectsSafeAreaInsets</key>
+		<true/>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.font</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>OTF</string>
+			<key>UTTypeIconFiles</key>
+			<array/>
+			<key>UTTypeIdentifier</key>
+			<string>otf</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>otf</string>
+				</array>
+				<key>public.mime-type</key>
+				<array>
+					<string>font/otf</string>
+				</array>
+			</dict>
+		</dict>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.font</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>TTF</string>
+			<key>UTTypeIconFiles</key>
+			<array/>
+			<key>UTTypeIdentifier</key>
+			<string>ttf</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>ttf</string>
+				</array>
+				<key>public.mime-type</key>
+				<array>
+					<string>font/ttf</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

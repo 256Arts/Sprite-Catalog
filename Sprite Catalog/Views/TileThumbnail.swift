@@ -1,0 +1,66 @@
+import SwiftUI
+
+/// Normal thumbnail for use in the grid
+struct TileThumbnail: View {
+    
+    @State var tile: SpriteSet.Tile
+    
+    var body: some View {
+        #if os(visionOS)
+        Image(sprite: tile.variants[0].frameImage())
+            .resizable()
+            .interpolation(.none)
+            .scaledToFit()
+            .padding(6)
+            .frame(minWidth: 64, idealWidth: 64, minHeight: 64, idealHeight: 64)
+        #else
+        RoundedRectangle(cornerRadius: 16)
+            .foregroundStyle(Color.groupedCellBackground)
+            .aspectRatio(1, contentMode: .fit)
+            .frame(minWidth: 64, idealWidth: 64, minHeight: 64, idealHeight: 64)
+            .overlay {
+                Image(sprite: tile.variants[0].frameImage())
+                    .resizable()
+                    .interpolation(.none)
+                    .scaledToFit()
+                    .padding(6)
+            }
+        #endif
+    }
+}
+
+/// Thumbnail with no border or background
+struct PlainTileThumbnail: View {
+    
+    @State var tile: SpriteSet.Tile
+    
+    var body: some View {
+        Image(sprite: tile.variants[0].frameImage())
+            .resizable()
+            .interpolation(.none)
+            .aspectRatio(contentMode: .fit)
+    }
+}
+
+/// Larger thumbnail
+struct ArtworkTileThumbnail: View {
+    
+    @State var tile: SpriteSet.Tile
+    
+    var body: some View {
+        Rectangle()
+            .foregroundColor(.clear)
+            .background(
+                Image(sprite: tile.variants[0].frameImage())
+                    .resizable()
+                    .interpolation(.none)
+                    .scaledToFill()
+            )
+            .aspectRatio(1, contentMode: .fit)
+            .cornerRadius(16)
+    }
+}
+
+#Preview {
+    TileThumbnail(tile: .init(variants: [.init(imageName: "")]))
+}
