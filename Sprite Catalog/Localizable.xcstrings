@@ -3,19 +3,13 @@
   "strings" : {
     "%@" : {
       "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@"
-          }
-        },
         "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@"
+          }
+        },
+        "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@"
@@ -27,7 +21,13 @@
             "value" : "%@"
           }
         },
-        "es" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@"
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@"
@@ -37,25 +37,19 @@
     },
     "%@ (%@)" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ (%2$@)"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$@ (%2$@)"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$@ (%2$@)"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$@ (%2$@)"
-          }
-        },
-        "de" : {
+        "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@ (%2$@)"
@@ -67,7 +61,13 @@
             "value" : "%1$@ (%2$@)"
           }
         },
-        "es" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ (%2$@)"
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@ (%2$@)"
@@ -111,19 +111,13 @@
     },
     "%lld" : {
       "localizations" : {
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
-          }
-        },
         "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld"
@@ -135,7 +129,13 @@
             "value" : "%lld"
           }
         },
-        "es" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld"
@@ -346,6 +346,9 @@
           }
         }
       }
+    },
+    "Any Perspective" : {
+
     },
     "Any Size" : {
       "localizations" : {
@@ -1270,6 +1273,21 @@
           }
         }
       }
+    },
+    "Delete “%@”?" : {
+
+    },
+    "Delete %lld Sprites?" : {
+
+    },
+    "Delete Sprite" : {
+
+    },
+    "Delete Sprites" : {
+
+    },
+    "Delete…" : {
+
     },
     "Deselect All" : {
       "localizations" : {
@@ -3175,6 +3193,9 @@
         }
       }
     },
+    "None" : {
+
+    },
     "Now you can celebrate by tapping the sprite collection from the \"Browse\" tab, and trying out the new features!" : {
       "localizations" : {
         "de" : {
@@ -3514,6 +3535,9 @@
           }
         }
       }
+    },
+    "Perspective" : {
+
     },
     "Preview Mode" : {
       "localizations" : {
@@ -3922,6 +3946,9 @@
           }
         }
       }
+    },
+    "Share" : {
+
     },
     "Show Artist" : {
       "localizations" : {
@@ -4501,6 +4528,12 @@
         }
       }
     },
+    "These sprites will be deleted from iCloud on all your devices." : {
+
+    },
+    "This sprite will be deleted from iCloud on all your devices." : {
+
+    },
     "Tiles" : {
       "localizations" : {
         "de" : {
@@ -4842,5 +4875,5 @@
       }
     }
   },
-  "version" : "1.0"
+  "version" : "1.3"
 }
